@@ -93,6 +93,8 @@ Each agent works alone, but they are made to follow each other:
 | 2 | [backend](https://github.com/Alameh777/backend-agent) | Studies the front end, shows a plan, then builds everything behind it |
 | 3 | **qa** (this one) | Tests the whole project, fixes the problems and writes the report |
 
+**Want all three?** Install them with one command from [AI Agents Full Team](https://github.com/Alameh777/ai-agents-full-team).
+
 ## Make it yours
 
 The whole agent is one readable file: [`agents/qa.md`](agents/qa.md). It expects many users, Docker, and content in Arabic and English. If that does not match your work, change "What you work on" and the targets under "Speed and heavy use".
