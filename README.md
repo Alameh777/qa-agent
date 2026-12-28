@@ -66,7 +66,7 @@ Use the qa agent to check what changed since the last commit.
 
 ## How it works
 
-1. **Prepare.** Starts the project in Docker and lists every page, button, route, role and port.
+1. **Prepare.** Asks about Docker if that is not clear yet, starts the project, and lists every page, button, route, role and port.
 2. **Test.** Features, security, screen sizes and languages, speed and heavy use.
 3. **Fix.** One problem at a time: record, find the cause, fix, retest, protect with an automated test.
 4. **Final round.** Rebuilds from scratch and repeats the checklist, because late fixes can break earlier work.
@@ -89,7 +89,7 @@ Each agent works alone, but they are made to follow each other:
 
 | Step | Agent | Job |
 | --- | --- | --- |
-| 1 | [frontend](https://github.com/Alameh777/frontend-agent) | Designs and builds the pages, and sets up Docker for them |
+| 1 | [frontend](https://github.com/Alameh777/frontend-agent) | Designs and builds the pages |
 | 2 | [backend](https://github.com/Alameh777/backend-agent) | Studies the front end, shows a plan, then builds everything behind it |
 | 3 | **qa** (this one) | Tests the whole project, fixes the problems and writes the report |
 
@@ -97,7 +97,7 @@ Each agent works alone, but they are made to follow each other:
 
 ## Make it yours
 
-The whole agent is one readable file: [`agents/qa.md`](agents/qa.md). It expects many users, Docker, and content in Arabic and English. If that does not match your work, change "What you work on" and the targets under "Speed and heavy use".
+The whole agent is one readable file: [`agents/qa.md`](agents/qa.md). It expects many users, and content in Arabic and English. If that does not match your work, change "What you work on" and the targets under "Speed and heavy use".
 
 ## Good to know
 
