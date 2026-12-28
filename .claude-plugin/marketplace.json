@@ -1,0 +1,14 @@
+{
+  "name": "qa-agent",
+  "description": "A QA agent for Claude Code that tries to break your project, fixes what broke, and explains what it learned.",
+  "owner": {
+    "name": "Alameh"
+  },
+  "plugins": [
+    {
+      "name": "qa-agent",
+      "source": "./",
+      "description": "QA agent for Claude Code: tests features, security, responsive design and heavy use, fixes each problem, retests it, and writes a report you can learn from."
+    }
+  ]
+}

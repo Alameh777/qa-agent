@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 420" role="img" aria-label="qa-agent: Breaks it. Fixes it. Tells you why.">
+<rect width="1280" height="420" fill="#f3f6f4"/>
+<text x="72" y="136" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="70" font-weight="700" fill="#16211d">Breaks it. Fixes it.</text>
+<text x="72" y="218" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="70" font-weight="700" fill="#16211d">Tells you why.</text>
+<line x1="72" y1="292" x2="1208" y2="292" stroke="#c9d3ce" stroke-width="2"/>
+<rect x="72" y="322" width="190" height="54" rx="8" fill="none" stroke="#aab7b1" stroke-width="2"/>
+<text x="167.0" y="357" text-anchor="middle" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="24" font-weight="600" fill="#5b6762">frontend</text>
+<path d="M276 349 h34 m-9 -8 l9 8 l-9 8" fill="none" stroke="#5b6762" stroke-width="2.5"/>
+<rect x="324" y="322" width="190" height="54" rx="8" fill="none" stroke="#aab7b1" stroke-width="2"/>
+<text x="419.0" y="357" text-anchor="middle" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="24" font-weight="600" fill="#5b6762">backend</text>
+<path d="M528 349 h34 m-9 -8 l9 8 l-9 8" fill="none" stroke="#5b6762" stroke-width="2.5"/>
+<rect x="576" y="322" width="110" height="54" rx="8" fill="#0b6b4f" stroke="#0b6b4f" stroke-width="2"/>
+<text x="631.0" y="357" text-anchor="middle" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="24" font-weight="600" fill="#ffffff">qa</text>
+<text x="1208" y="357" text-anchor="end" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="24" fill="#5b6762">for Claude Code</text></svg>

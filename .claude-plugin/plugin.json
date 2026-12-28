@@ -1,0 +1,11 @@
+{
+  "name": "qa-agent",
+  "version": "1.0.0",
+  "description": "QA agent for Claude Code: tests features, security, responsive design and heavy use, fixes each problem, retests it, and writes a report you can learn from.",
+  "author": {
+    "name": "Alameh",
+    "url": "https://github.com/Alameh777"
+  },
+  "repository": "https://github.com/Alameh777/qa-agent",
+  "license": "MIT"
+}
